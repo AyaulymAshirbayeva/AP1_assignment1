@@ -2,7 +2,6 @@ package library
 
 import (
 	"bufio"
-	"errors"
 	"fmt"
 	"strings"
 )
@@ -186,5 +185,3 @@ func RunMenu(scanner *bufio.Scanner) {
 		}
 	}
 }
-
-var _ = errors.New

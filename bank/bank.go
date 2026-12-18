@@ -76,7 +76,7 @@ func (a *BankAccount) ShowTransactions() {
 
 // b6
 func RunMenu(scanner *bufio.Scanner) {
-	account := NewBankAccount("123456789", "Ayaulym", 10000)
+	account := NewBankAccount("123456789", "Ayaulym", 0)
 
 	for {
 		fmt.Println("\n=== Bank Account Menu ===")

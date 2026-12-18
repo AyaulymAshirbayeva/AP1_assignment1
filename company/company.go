@@ -1,7 +1,6 @@
 package company
 
 import (
-	"errors"
 	"fmt"
 )
 
@@ -122,5 +121,3 @@ func RunMenu() {
 	}
 	company.ListEmployees()
 }
-
-var _ = errors.New
